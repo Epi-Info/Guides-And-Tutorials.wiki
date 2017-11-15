@@ -1,1 +1,0 @@
-![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/epi_info_logo_full_half.png)
